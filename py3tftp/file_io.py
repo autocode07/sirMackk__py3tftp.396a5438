@@ -7,8 +7,6 @@ def sanitize_fname(fname):
     """
     Ensures that fname is a path under the current working directory.
     """
-    # Remove root (/) and parent (..) directory references.
-    path = os.fsdecode(fname).lstrip('./')
     abs_path = Path.cwd() / path
 
     # Verify that the formed path is under the current working directory.
