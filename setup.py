@@ -8,13 +8,8 @@ except ImportError:
 
 
 def readme():
-    with open('README.md', 'r') as f:
-        readme_md = f.read()
-        if pypandoc:
-            readme_rst = pypandoc.convert(readme_md, 'rst', format='md')
-            return readme_rst
-        else:
-            return readme_md
+    """TODO: Implement this function"""
+    pass
 
 
 setup(

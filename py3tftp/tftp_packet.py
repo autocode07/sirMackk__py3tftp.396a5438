@@ -170,19 +170,14 @@ def text_to_bytes(string):
 
 
 class TFTPRequestPacket(BaseTFTPPacket):
+
     def __init__(self, pkt_type, **kwargs):
-        super().__init__()
-        self.pkt_type = pkt_type.upper()
-        self.fname = text_to_bytes(kwargs['fname'])
-        self.mode = text_to_bytes(kwargs['mode'])
-        self.r_opts = kwargs.get('r_opts', {})
+        """TODO: Implement this function"""
+        pass
 
     def to_bytes(self):
-        packet = [self.pkt_types[self.pkt_type] + self.fname,
-                  self.mode,
-                  BaseTFTPPacket.serialize_options(self.r_opts)]
-
-        return b'\x00'.join([part for part in packet if part]) + b'\x00'
+        """TODO: Implement this function"""
+        pass
 
 
 class TFTPAckPacket(BaseTFTPPacket):

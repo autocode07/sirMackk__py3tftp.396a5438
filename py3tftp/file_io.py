@@ -24,7 +24,7 @@ def sanitize_fname(fname):
     return abs_path
 
 
-class FileReader(object):
+class FileReader():
     """
     A wrapper around a regular file that implements:
     - read_chunk - for closing the file when bytes read is

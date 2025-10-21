@@ -52,7 +52,8 @@ class Netascii:
 
     @property
     def closed(self):
-        return self._reader.closed
+        """TODO: Implement this function"""
+        pass
 
     def flush(self):
         self._reader.flush()

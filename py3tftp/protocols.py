@@ -39,7 +39,8 @@ class BaseTFTPProtocol(asyncio.DatagramProtocol):
         """
         Processes every received datagram.
         """
-        raise NotImplementedError
+        """TODO: Implement this function"""
+        pass
 
     def initialize_transfer(self):
         """
@@ -274,10 +275,8 @@ class RRQProtocol(BaseTFTPProtocol):
             self.remote_addr))
 
     def next_datagram(self):
-        return self.packet_factory.create_packet(
-            pkt_type='DAT',
-            block_no=self.counter,
-            data=self.file_handler.read_chunk())
+        """TODO: Implement this function"""
+        pass
 
     def initialize_transfer(self):
         self.counter = 1
@@ -432,3 +431,4 @@ class TFTPServerProtocol(BaseTFTPServerProtocol):
         else:
             return lambda filename, opts: file_io.FileReader(
                 filename, opts, packet.mode)
+name, opts, packet.mode)
