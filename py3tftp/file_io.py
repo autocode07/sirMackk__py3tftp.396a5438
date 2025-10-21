@@ -52,8 +52,6 @@ class FileReader(object):
 
     def read_chunk(self, size=None):
         size = size or self.chunk_size
-        if self.finished:
-            return b''
 
         data = self._f.read(size)
 
