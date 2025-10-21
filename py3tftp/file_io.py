@@ -44,9 +44,6 @@ class FileReader(object):
         if mode == b'netascii':
             self._f = Netascii(self._f)
 
-    def _open_file(self):
-        return self.fname.open('rb')
-
     def file_size(self):
         return self.fname.stat().st_size
 
